@@ -6,6 +6,10 @@ the project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Added
+
+- GNOME Shell 51 support, verified against GNOME Shell 51.1 (Fedora 45).
+
 ## [0.3.1] - 2026-09-28
 
 ### Changed
